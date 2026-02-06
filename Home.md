@@ -37,31 +37,18 @@ Cipher Toolbox bridges that gap by:
 The project is organized by cryptographic category, making it easy to navigate and extend.  
 
 ```text  
-cipher_tool/  
-├── classical/  
-│   ├── substitution/  
-│   │   ├── caesar.py  
-│   │   ├── atbash.py  
-│   │   └── affine.py  
-│   ├── polyalphabetic/  
-│   │   ├── vigenere.py  
-│   │   ├── autokey.py  
-│   │   └── beaufort.py  
-│   └── transposition/  
-│       ├── rail_fence.py  
-│       └── columnar.py  
-│  
-├── modern/  
-│   ├── symmetric/  
-│   │   ├── xor.py  
-│   │   ├── aes.py  
-│   │   └── chacha20.py  
-│   └── asymmetric/  
-│       └── rsa.py  
-│  
-└── core/  
-    ├── base.py  
-    └── registry.py  
+
+cipher_tool/
+├── classical/
+│   ├── substitution/     # Caesar, Atbash, Affine
+│   ├── polyalphabetic/   # Vigenère, Autokey, Beaufort
+│   └── transposition/    # Rail Fence, Columnar
+├── modern/
+│   ├── symmetric/        # XOR, AES, ChaCha20
+│   └── asymmetric/       # RSA
+└── core/
+    ├── base.py          # Abstract base class
+    └── registry.py      # Cipher registration system
 
 ```  
 
