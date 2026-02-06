@@ -167,12 +167,14 @@ pip install cipher-toolbox
 Python **API**  
 
 ```python  
-from cipher_tool.classical.substitution.caesar import CaesarCipher  
+from cipher_tool import encrypt, decrypt
 
-cipher = CaesarCipher(shift=3)  
+# Caesar cipher
+ciphertext = encrypt("caesar", "HELLO WORLD", shift=3)
+print(ciphertext)  # KHOOR ZRUOG
 
-encrypted = cipher.encrypt(*HELLO*)  
-decrypted = cipher.decrypt(encrypted)  
+plaintext = decrypt("caesar", ciphertext, shift=3)
+print(plaintext)   # HELLO WORLD 
 
 ```  
 
