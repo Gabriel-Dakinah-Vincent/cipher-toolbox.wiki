@@ -182,7 +182,9 @@ print(plaintext)   # HELLO WORLD
 
 ```bash  
 
-cipher-tool encrypt vigenere ***SECRET** **MESSAGE*** --key *KEY*  
+# Encrypt with keyword
+cipher-tool encrypt vigenere "HELLO WORLD" --key "SECRET"
+# Output: ZINCS KCVNH
 
 ```  
 
